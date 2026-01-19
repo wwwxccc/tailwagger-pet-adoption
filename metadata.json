@@ -1,0 +1,7 @@
+{
+  "name": "TailWagger Pet Adoption",
+  "description": "A comprehensive pet discovery and adoption application featuring a seamless search experience, detailed pet profiles, and a multi-step adoption application wizard. Built with React and Tailwind CSS for a premium mobile-first user experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
